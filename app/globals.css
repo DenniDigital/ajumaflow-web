@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'DM Sans', sans-serif;
+  --radius: 12px;
+
+  --gold:       #D4A017;
+  --gold-light: #FFF3CC;
+  --green:      #006B3F;
+  --red:        #CE1126;
+}
+
+html { scroll-behavior: smooth; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+body {
+  font-family: var(--font-body);
+  background: #FAFAF8;
+  color: #1A1A1A;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, a, [role="button"] {
+  touch-action: manipulation;
+}
+
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d4d3cc; border-radius: 4px; }
+
+.card {
+  @apply bg-white rounded-2xl border border-stone-100 shadow-sm;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.card:hover {
+  box-shadow: 0 4px 16px -4px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+@media (hover: none) {
+  .card:hover { transform: none; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+}

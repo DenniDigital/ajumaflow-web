@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AjumaFlow">
+  <rect width="512" height="512" rx="96" fill="#006B3F"/>
+  <path fill-rule="evenodd" fill="#D4A017"
+    d="M256,60 L440,452 L72,452 Z M256,120 L317,265 L195,265 Z"/>
+  <polygon points="160,265 352,265 371,305 141,305" fill="#D4A017"/>
+</svg>

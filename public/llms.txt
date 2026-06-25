@@ -1,0 +1,69 @@
+# AjumaFlow
+
+AjumaFlow is a business management SaaS platform built specifically for small and medium enterprises (SMEs) in Ghana.
+
+## What it does
+
+AjumaFlow is a complete business operating system. Every plan includes: invoicing, cashbook, income and expense tracking, recurring invoices, customer and supplier management, leads CRM, stock management, cash and credit sales, and full financial reports (Profit & Loss, Balance Sheet, Cashflow).
+
+Paid plans unlock: payroll with SSNIT Schedule 4 and PAYE GRA 2025 tax bands, bulk WhatsApp and SMS campaigns, quotes, sales orders, multiple branches, and industry-specific vertical modules.
+
+## Plans and pricing (Ghana Cedis, GHS)
+
+- **Free** — GHS 0/month forever. Full core platform: invoicing, cashbook, stock, CRM, reports, 1 user. Includes 14-day Pro trial on signup.
+- **Starter** — GHS 49/month. Everything in Free plus up to 5 staff, payroll, SSNIT & PAYE reports, bulk WhatsApp & SMS campaigns, quotes, sales orders, multiple branches.
+- **Growth** — GHS 99/month. Everything in Starter plus 1 vertical industry module (salon, pharmacy, restaurant, etc.).
+- **Business** — GHS 149/month. Everything in Growth plus up to 3 vertical modules and up to 10 staff users.
+- **Pro** — GHS 199/month. Everything in Business plus ALL vertical modules unlocked, unlimited staff, dedicated onboarding call.
+- Annual billing saves 2 months on all paid plans.
+
+## Industry modules (21 available)
+
+AjumaFlow offers 21 industry-specific modules:
+
+**Retail:** General Shop (Kiosk), Fashion Store, Pharmacy, Spare Parts, Electronics Shop
+
+**Service:** Salon Suite, Repair Shop, Laundry, Jobs & Projects (Contractor), Tailor Studio
+
+**Distribution & Trade:** Wholesaler, FMCG Distributor, Trade Merchant
+
+**Food & Beverage:** Restaurant, Chop Bar, Bakery
+
+**Manufacturing:** Manufacturing, Food Producer, Bindery, Book Production (Publishing)
+
+**Agriculture:** Farmer
+
+## Ghana-specific features
+
+- GRA-compliant invoices with VAT, NHIL, GETFL and COVID levy
+- SSNIT deductions: 13.5% employer, 5.5% employee (Schedule 4 reports)
+- PAYE tax with GRA 2025 tax bands
+- Ghana Cedi (GHS) currency throughout
+- MoMo (MTN, Vodafone, AirtelTigo) payment recording
+- Paystack payment processing (Ghana's leading processor)
+- WhatsApp and SMS messaging via tenant's own credentials (zero platform messaging cost)
+- TIN support on invoices
+
+## Key facts
+
+- Free plan is free forever — no credit card required
+- 14-day Pro trial included for all new accounts
+- Mobile-first: works on any Android or iPhone browser
+- Billing via Paystack (Ghana)
+- No per-message cost to AjumaFlow — businesses use their own WhatsApp Business API and SMS credentials
+
+## Company
+
+- Product: AjumaFlow (ajumaflow.com)
+- App: app.ajumaflow.com
+- Built by: DenniDigital
+- Country: Ghana
+- Founded: 2026
+
+## Comparisons
+
+**vs Wave Accounting:** Wave is free accounting software (US-focused). AjumaFlow adds payroll with SSNIT/PAYE, stock management, CRM, industry modules, and WhatsApp campaigns — all built for Ghana.
+
+**vs QuickBooks:** QuickBooks targets large businesses with complex pricing ($30–$200/month USD). AjumaFlow starts free, is built for Ghana's regulatory environment, and costs a fraction of the price.
+
+**vs Excel/Paper:** AjumaFlow replaces spreadsheets and paper records with real-time reports, automatic reconciliation, and mobile access.
